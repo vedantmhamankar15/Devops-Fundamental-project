@@ -1,0 +1,35 @@
+=== FAILED LOGIN ATTEMPTS ===
+
+=== SSH LOGIN ACTIVITY ===
+Dec 09 04:58:25 ip-10-0-0-8 sshd-session[1091]: Accepted publickey for ubuntu from 13.239.158.3 port 33976 ssh2: ED25519 SHA256:R65b7NSHtysdz8KmWXZSLIWqX8yuCtTajQSJvjg8U/Q
+Dec 09 05:05:17 ip-10-0-0-8 sshd-session[8140]: Accepted publickey for ubuntu from 13.239.158.5 port 4923 ssh2: ED25519 SHA256:cpWWeU4EPV54w11N4yRC77Ni2dGaClWyagkHha69g7g
+Dec 09 05:06:19 ip-10-0-0-8 sshd-session[8558]: Accepted publickey for ubuntu from 13.239.158.4 port 55498 ssh2: ED25519 SHA256:Jy7dZe2hHgSrsz7xnQTDNl3+zO2m7HEJBOYmo8Aiux0
+Dec 09 08:09:37 ip-10-0-0-8 sshd-session[976]: Accepted publickey for ubuntu from 13.239.158.4 port 63461 ssh2: ED25519 SHA256:nyFXw2yKomjsS/nQs0oc1DQKPC6OW4Sr6Ww9NdIDSwI
+Dec 10 06:02:36 ip-10-0-0-8 sshd-session[1022]: Accepted publickey for ubuntu from 13.239.158.3 port 53204 ssh2: ED25519 SHA256:cpPNFkMYqjdBEztU12UxuTTy6WPrJEaA+Yuyr7DYP6A
+Dec 10 09:18:16 ip-10-0-0-8 sshd-session[971]: Accepted publickey for ubuntu from 13.239.158.3 port 47360 ssh2: ED25519 SHA256:D9v4ULIbeedmvOMOS2rA3+ZzlEQIaffw0p2RSNcNfZ4
+Dec 10 09:51:56 ip-10-0-0-8 sshd-session[1540]: Accepted publickey for ubuntu from 13.239.158.3 port 11807 ssh2: ED25519 SHA256:JrFKIihnNhrcAL+SSybVhwLjkeC3PLBwuhY0zJf2Ko8
+
+=== SYSTEM ERRORS ===
+Dec 10 09:17:56 ip-10-0-0-8 kernel: piix4_smbus 0000:00:01.3: SMBus base address uninitialized - upgrade BIOS or use force_addr=0xaddr
+
+=== WARNING MESSAGES ===
+Dec 10 09:17:55 ip-10-0-0-8 kernel: MDS CPU bug present and SMT on, data leak possible. See https://www.kernel.org/doc/html/latest/admin-guide/hw-vuln/mds.html for more details.
+Dec 10 09:17:55 ip-10-0-0-8 kernel: MMIO Stale Data CPU bug present and SMT on, data leak possible. See https://www.kernel.org/doc/html/latest/admin-guide/hw-vuln/processor_mmio_stale_data.html for more details.
+Dec 10 09:17:55 ip-10-0-0-8 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Dec 10 09:17:55 ip-10-0-0-8 kernel: i8042: Warning: Keylock active
+Dec 10 09:17:56 ip-10-0-0-8 kernel: piix4_smbus 0000:00:01.3: SMBus base address uninitialized - upgrade BIOS or use force_addr=0xaddr
+Dec 10 09:17:56 ip-10-0-0-8 kernel: ena 0000:00:05.0: LLQ is not supported Fallback to host mode policy.
+Dec 10 09:17:57 ip-10-0-0-8 (udev-worker)[338]: ens5: Could not set WakeOnLan to off, ignoring: Operation not supported
+Dec 10 09:17:57 ip-10-0-0-8 kernel: faux_driver regulatory: Direct firmware load for regulatory.db failed with error -2
+Dec 10 09:17:59 ip-10-0-0-8 (acpid)[582]: acpid.service: Referenced but unset environment variable evaluates to an empty string: OPTIONS
+Dec 10 09:17:59 ip-10-0-0-8 (cron)[586]: cron.service: Referenced but unset environment variable evaluates to an empty string: EXTRA_OPTS
+Dec 10 09:18:00 ip-10-0-0-8 (irqbalance)[596]: irqbalance.service: Referenced but unset environment variable evaluates to an empty string: IRQBALANCE_ARGS
+Dec 10 09:18:02 ip-10-0-0-8 kernel: nvme nvme0: using unchecked data buffer
+Dec 10 09:18:03 ip-10-0-0-8 kernel: kauditd_printk_skb: 177 callbacks suppressed
+Dec 10 09:18:07 ip-10-0-0-8 chronyd[704]: System clock wrong by 1.142157 seconds
+Dec 10 09:18:08 ip-10-0-0-8 chronyd[704]: System clock was stepped by 1.142157 seconds
+Dec 10 09:43:22 ip-10-0-0-8 irqbalance[596]: Cannot change IRQ 26 affinity: Permission denied
+Dec 10 09:43:22 ip-10-0-0-8 irqbalance[596]: IRQ 26 affinity is now unmanaged
+Dec 10 09:51:42 ip-10-0-0-8 irqbalance[596]: Cannot change IRQ 25 affinity: Permission denied
+Dec 10 09:51:42 ip-10-0-0-8 irqbalance[596]: IRQ 25 affinity is now unmanaged
+Dec 10 10:00:01 ip-10-0-0-8 kernel: workqueue: drm_fb_helper_damage_work hogged CPU for >10000us 4 times, consider switching to WQ_UNBOUND
