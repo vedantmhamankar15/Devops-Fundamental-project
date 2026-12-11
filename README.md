@@ -127,3 +127,26 @@ DevOps-Fundamentals-Project/
 
 ## Challenges Faced 
 
+One of the main challenges I faced was monitoring and analyzing Linux system logs. Identifying failed SSH login attempts, successful login activities, system errors, and warning messages was initially difficult.
+
+I explored Linux log files such as /var/log/auth.log and /var/log/syslog and used commands like grep, journalctl, and tail to filter and analyze log entries.
+
+## Learning Outcomes
+
+Learned AWS VPC, Subnet, Internet Gateway, and Route Table configuration.
+
+Gained practical experience in launching and managing EC2 instances.
+
+Learned Ubuntu Linux administration and package management.
+
+Understood Nginx installation and website deployment.
+
+Developed Bash scripts for server health checks and monitoring.
+
+Learned website backup automation.
+
+Gained experience in Linux log monitoring and troubleshooting.
+
+Practiced Git version control and GitHub repository management.
+
+Improved technical documentation and project deployment skills.
